@@ -884,10 +884,13 @@
         seats: [
           { seat: 1, name: 'Anh Thư', vip: false, notes: '' },
           { seat: 2, name: 'Xuân Thy', vip: false, notes: '' },
-          { seat: 3, name: 'Như Quỳnh', vip: false, notes: '' },
-          { seat: 4, name: 'MiCheo', vip: false, notes: '' },
-          { seat: 5, name: 'Mun', vip: false, notes: '' },
-          { seat: 6, name: 'Huy', vip: false, notes: '' }
+          { seat: 3, name: 'MiCheo', vip: false, notes: '' },
+          { seat: 4, name: 'Mun', vip: false, notes: '' },
+          { seat: 5, name: 'Huy', vip: false, notes: '' },
+          { seat: 6, name: 'Anh Minh', vip: false, notes: '' },
+          { seat: 7, name: '.1.02', vip: false, notes: '' },
+          { seat: 8, name: 'Anh Thành', vip: false, notes: '' },
+          { seat: 9, name: 'Bạn Anh Thành', vip: false, notes: '' }
         ]
       },
       '24':  {
@@ -969,31 +972,29 @@
       '19':  {
         group: 'International University',
         seats: [
-          { seat: 1, name: 'Anh Thắng', vip: true, notes: '' },
-          { seat: 2, name: 'bạn gái anh Thắng', vip: false, notes: '' },
+          { seat: 1, name: 'Anh Thắng', vip: false, notes: '' },
+          { seat: 2, name: 'Yến', vip: false, notes: '' },
           { seat: 3, name: 'Chị Vân', vip: false, notes: '' },
           { seat: 4, name: 'Chị Hương', vip: false, notes: '' },
-          { seat: 5, name: 'Yến', vip: false, notes: '' },
-          { seat: 6, name: 'Chị Như', vip: true, notes: '' },
-          { seat: 7, name: 'Chồng chị Như', vip: false, notes: '' },
-          { seat: 8, name: 'Minh Trí', vip: false, notes: '' },
-          { seat: 9, name: 'Minh Thanh', vip: false, notes: '' },
-          { seat: 10, name: 'Quỳnh Nhi', vip: false, notes: '' }
+          { seat: 5, name: 'Chị Như', vip: false, notes: '' },
+          { seat: 6, name: 'Chồng chị Như', vip: true, notes: '' },
+          { seat: 7, name: 'Minh Thanh', vip: false, notes: '' },
+          { seat: 8, name: 'Quỳnh Nhi', vip: false, notes: '' },
+          { seat: 9, name: 'Minh Nguyệt', vip: false, notes: '' },
+          { seat: 10, name: 'Chồng Minh Nguyệt', vip: false, notes: '' }
         ]
       },
       '18':  {
         group: 'Thầy cô',
         seats: [
-          { seat: 1, name: 'Thầy Hải', vip: false, notes: '' },
-          { seat: 2, name: 'vợ thầy Hải', vip: false, notes: '' },
-          { seat: 3, name: 'Cô Phương', vip: false, notes: '' },
-          { seat: 4, name: 'Panda', vip: false, notes: '' },
-          { seat: 5, name: 'chồng cô Phương', vip: false, notes: '' },
-          { seat: 6, name: 'cô Quyên', vip: false, notes: '' },
-          { seat: 7, name: 'Chồng cô Quyên', vip: false, notes: '' },
-          { seat: 8, name: 'Anh Hoàng', vip: false, notes: '' },
-          { seat: 9, name: 'vợ anh Hoàng', vip: false, notes: '' },
-          { seat: 10, name: 'Thầy Tài', vip: false, notes: '' }
+          { seat: 1, name: 'Cô Phương', vip: false, notes: '' },
+          { seat: 2, name: 'Panda', vip: false, notes: '' },
+          { seat: 3, name: 'chồng cô Phương', vip: false, notes: '' },
+          { seat: 4, name: 'cô Quyên', vip: false, notes: '' },
+          { seat: 5, name: 'Chồng cô Quyên', vip: false, notes: '' },
+          { seat: 6, name: 'Anh Hoàng', vip: false, notes: '' },
+          { seat: 7, name: 'vợ anh Hoàng', vip: false, notes: '' },
+          { seat: 8, name: 'Thầy Tài', vip: false, notes: '' }
         ]
       },
       '13':  { group: 'Gia Đình cô dâu #1', vipGroup: true, seats: [] },
@@ -1031,6 +1032,15 @@
         .replace(/Đ/g, 'D')
         .toLowerCase()
         .trim();
+    }
+
+    function displayNote(notes) {
+      const text = String(notes || '').trim();
+      if (!text) return '';
+      if (normalizeText(text) === 'kem ghe em be') {
+        return 'Baby seat included · Kèm ghế em bé';
+      }
+      return text;
     }
 
     // Build structured table state
@@ -1311,7 +1321,7 @@
       if (seatObj && seatObj.notes) {
         const noteBadge = document.createElement('span');
         noteBadge.className = 'badge-note';
-        noteBadge.textContent = `👶 ${seatObj.notes}`;
+        noteBadge.textContent = `👶 ${displayNote(seatObj.notes)}`;
         passNameEl.appendChild(noteBadge);
       }
 
@@ -1436,7 +1446,7 @@
         if (item.notes) {
           const noteTag = document.createElement('span');
           noteTag.className = 'badge-note';
-          noteTag.textContent = item.notes;
+          noteTag.textContent = displayNote(item.notes);
           nameLine.appendChild(noteTag);
         }
 
