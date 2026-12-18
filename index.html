@@ -871,7 +871,7 @@
       { id: '5',   x: 1216, y: 566, zone: 'Right Outer Column' }
     ];
 
-    // Pre-loaded Guest Data (properly escaped strings, Anh Thắng vip: false)
+    // Guest list from the seating chart CSV.
     const INITIAL_GUEST_DATA = {
       'DP1': { group: 'Dự Phòng 1 (Reserve)', seats: [] },
       'DP2': { group: 'Dự Phòng 2 (Reserve)', seats: [] },
@@ -893,16 +893,16 @@
       '24':  {
         group: 'University of Tsukuba & GKS',
         seats: [
-          { seat: 1, name: 'Jed', vip: false, notes: '' },
-          { seat: 2, name: 'Pedro', vip: false, notes: '' },
-          { seat: 3, name: 'Pao', vip: false, notes: '' },
+          { seat: 1, name: 'Margaux', vip: false, notes: '' },
+          { seat: 2, name: 'Tas', vip: false, notes: '' },
+          { seat: 3, name: 'Atom', vip: false, notes: '' },
           { seat: 4, name: 'Phương (Tâm Anh)', vip: false, notes: '' },
           { seat: 5, name: 'Gia Linh', vip: true, notes: 'kèm ghế em bé' },
           { seat: 6, name: 'Chồng Gia Linh', vip: false, notes: '' },
           { seat: 7, name: 'Nam (GKS)', vip: false, notes: '' },
           { seat: 8, name: 'Anh Toàn (Y Dược)', vip: false, notes: '' },
-          { seat: 9, name: 'Joy', vip: false, notes: '' },
-          { seat: 10, name: 'Ashey', vip: false, notes: '' }
+          { seat: 9, name: 'Sergio', vip: false, notes: '' },
+          { seat: 10, name: 'Nicolas', vip: false, notes: '' }
         ]
       },
       '25':  {
@@ -924,52 +924,52 @@
       '22':  {
         group: "Groom's family",
         seats: [
-          { seat: 1, name: 'Michelle', vip: true, notes: '' },
-          { seat: 2, name: 'Nicolas', vip: true, notes: '' },
-          { seat: 3, name: 'Lucia', vip: true, notes: '' },
-          { seat: 4, name: 'Luna', vip: true, notes: '' },
-          { seat: 5, name: 'Carlos', vip: true, notes: '' },
-          { seat: 6, name: 'Leo', vip: true, notes: '' },
-          { seat: 7, name: 'Leo baby', vip: true, notes: '' },
-          { seat: 8, name: 'Nicole', vip: true, notes: '' },
-          { seat: 9, name: 'Beatrics', vip: true, notes: '' },
-          { seat: 10, name: 'David', vip: true, notes: '' }
+          { seat: 1, name: 'David', vip: true, notes: '' },
+          { seat: 2, name: 'Beatrice', vip: true, notes: '' },
+          { seat: 3, name: 'Nicole + Leo Jr', vip: true, notes: 'kèm ghế em bé' },
+          { seat: 4, name: 'Leonardo', vip: true, notes: '' },
+          { seat: 5, name: 'Carlos jr', vip: true, notes: '' },
+          { seat: 6, name: 'Lucia', vip: true, notes: '' },
+          { seat: 7, name: 'Carlos Javier', vip: true, notes: '' },
+          { seat: 8, name: 'Luna', vip: true, notes: '' },
+          { seat: 9, name: 'Isa', vip: true, notes: '' },
+          { seat: 10, name: 'Michelle', vip: true, notes: '' }
         ]
       },
       '21':  {
         group: 'University of Tsukuba #1',
         seats: [
-          { seat: 1, name: 'Eguchi', vip: false, notes: '' },
-          { seat: 2, name: 'Sergio', vip: false, notes: '' },
-          { seat: 3, name: 'Atom', vip: false, notes: '' },
-          { seat: 4, name: 'Tas', vip: false, notes: '' },
-          { seat: 5, name: 'Marguax', vip: false, notes: '' },
-          { seat: 6, name: 'Hotokeyama', vip: false, notes: '' },
-          { seat: 7, name: 'Aoki', vip: false, notes: '' },
-          { seat: 8, name: 'Cho', vip: false, notes: '' },
-          { seat: 9, name: 'Yuuka', vip: false, notes: '' },
-          { seat: 10, name: 'Taiga', vip: false, notes: '' }
+          { seat: 1, name: 'Hotokeyama', vip: false, notes: '' },
+          { seat: 2, name: 'Eguchi', vip: false, notes: '' },
+          { seat: 3, name: 'Taiga', vip: false, notes: '' },
+          { seat: 4, name: 'Yuuka', vip: false, notes: '' },
+          { seat: 5, name: 'Cho', vip: false, notes: '' },
+          { seat: 6, name: 'Aoki', vip: false, notes: '' },
+          { seat: 7, name: 'Ho', vip: false, notes: '' },
+          { seat: 8, name: 'Ashley', vip: false, notes: '' },
+          { seat: 9, name: 'Joy', vip: false, notes: '' },
+          { seat: 10, name: 'Jed', vip: false, notes: '' }
         ]
       },
       '20':  {
         group: 'University of Tsukuba #2',
         seats: [
-          { seat: 1, name: 'Ho', vip: false, notes: '' },
-          { seat: 2, name: 'Boris', vip: false, notes: '' },
-          { seat: 3, name: 'Diar', vip: false, notes: '' },
-          { seat: 4, name: 'Erica', vip: false, notes: '' },
-          { seat: 5, name: 'Isa', vip: false, notes: '' },
-          { seat: 6, name: 'Tania', vip: false, notes: '' },
-          { seat: 7, name: 'Nanta', vip: false, notes: '' },
-          { seat: 8, name: 'Santi', vip: false, notes: '' },
-          { seat: 9, name: 'Diar', vip: false, notes: '' },
-          { seat: 10, name: 'Erica', vip: false, notes: '' }
+          { seat: 1, name: 'Boris', vip: false, notes: '' },
+          { seat: 2, name: 'Diar', vip: false, notes: '' },
+          { seat: 3, name: 'Erika', vip: false, notes: '' },
+          { seat: 4, name: 'Tania', vip: false, notes: '' },
+          { seat: 5, name: 'Nanta', vip: false, notes: '' },
+          { seat: 6, name: 'Santi', vip: false, notes: '' },
+          { seat: 7, name: 'Pedro', vip: false, notes: '' },
+          { seat: 8, name: 'Pao', vip: false, notes: '' },
+          { seat: 9, name: 'Lankha', vip: false, notes: '' },
+          { seat: 10, name: 'Simon', vip: false, notes: '' }
         ]
       },
       '19':  {
         group: 'International University',
         seats: [
-          { seat: 1, name: 'Anh Thắng', vip: false, notes: '' },
+          { seat: 1, name: 'Anh Thắng', vip: true, notes: '' },
           { seat: 2, name: 'bạn gái anh Thắng', vip: false, notes: '' },
           { seat: 3, name: 'Chị Vân', vip: false, notes: '' },
           { seat: 4, name: 'Chị Hương', vip: false, notes: '' },
@@ -1033,10 +1033,6 @@
         .trim();
     }
 
-    function isAnhThang(name) {
-      return normalizeText(name) === 'anh thang';
-    }
-
     // Build structured table state
     function initTablesFromData(dataObj) {
       tables = TABLE_POSITIONS.map(pos => {
@@ -1048,7 +1044,7 @@
           return {
             seatNum: sNum,
             name: gName,
-            vip: found ? (Boolean(found.vip) && !isAnhThang(gName)) : false,
+            vip: found ? Boolean(found.vip) : false,
             notes: found ? (found.notes || '') : ''
           };
         });
@@ -1494,7 +1490,7 @@
         const sNum = parseInt(cols[2], 10);
         const gName = cols[3] || '';
         const vipRaw = (cols[4] || '').toLowerCase();
-        const isVip = (vipRaw === 'yes' || vipRaw === 'vip' || vipRaw === 'true') && !isAnhThang(gName);
+        const isVip = vipRaw === 'yes' || vipRaw === 'vip' || vipRaw === 'true';
         const notes = cols[5] || '';
         if (sNum >= 1 && sNum <= 10 && gName) {
           newData[tId].seats.push({ seat: sNum, name: gName, vip: isVip, notes: notes });
